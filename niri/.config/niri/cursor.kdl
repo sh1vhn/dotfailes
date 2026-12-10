@@ -1,0 +1,9 @@
+// Managed by the Noctalia cursor plugin - edits here are overwritten.
+cursor {
+    xcursor-theme "Dokja"
+    xcursor-size 32
+}
+environment {
+    XCURSOR_THEME "Dokja"
+    XCURSOR_SIZE "32"
+}
